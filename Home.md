@@ -1,4 +1,4 @@
-# Welcome to the covid_webapp wiki!
+# COVID-19 Management System
 
 - 入退出の報告  
 ![base](https://github.com/chiru1221/covid_webapp/blob/main/fig/base.gif?raw=true)
