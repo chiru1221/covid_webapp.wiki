@@ -1,4 +1,4 @@
-# COVID-19 Management System
+# COVID-19 Management App
 
 - 入退出の報告  
 ![base](https://github.com/chiru1221/covid_webapp/blob/main/fig/base.gif?raw=true)
